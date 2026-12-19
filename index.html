@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b91">
+  <title>CHAND E-SEVA PORTAL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="logo">C</div><div><h1>CHAND E-SEVA PORTAL</h1><p>आपकी सुविधा, हमारा लक्ष्य</p></div></div>
+  <a class="call" href="https://wa.me/919813216697">WhatsApp संपर्क</a>
+</header>
+<section class="hero">
+  <span class="eyebrow">आपकी सेवा में</span>
+  <h2>सभी सेवाएँ, एक ही जगह</h2>
+  <p>अपनी जरूरत की सेवा चुनें, आवेदन भेजें और आवेदन की स्थिति देखें।</p>
+  <div class="hero-actions"><a class="btn white" href="#services">सेवाएँ देखें</a><a class="btn outline" href="#track">आवेदन की स्थिति</a></div>
+</section>
+<main>
+  <section id="services" class="section">
+    <div class="section-head"><div><span class="eyebrow blue">हमारी सेवाएँ</span><h2>सेवा चुनें</h2></div></div>
+    <div id="serviceGrid" class="grid"></div>
+  </section>
+  <section id="apply" class="section panel">
+    <span class="eyebrow blue">ऑनलाइन आवेदन</span><h2>आवेदन फॉर्म</h2>
+    <p class="muted">फॉर्म भरें। आवेदन जमा होने पर आपको एक आवेदन नंबर मिलेगा।</p>
+    <form id="applicationForm">
+      <div class="form-grid">
+        <label>पूरा नाम *<input name="name" required maxlength="80" placeholder="अपना नाम लिखें"></label>
+        <label>मोबाइल नंबर *<input name="phone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर"></label>
+        <label class="wide">कौन-सी सेवा चाहिए? *<select name="service" id="serviceSelect" required><option value="">सेवा चुनें</option></select></label>
+        <label class="wide">आवेदन से जुड़ी जानकारी *<textarea name="details" required rows="4" placeholder="कृपया अपनी जरूरत बताएं। आधार नंबर, OTP या पासवर्ड यहाँ न लिखें।"></textarea></label>
+      </div>
+      <p class="notice">सुरक्षा: इस शुरुआती संस्करण में कोई आधार नंबर, OTP, बैंक विवरण या पहचान दस्तावेज अपलोड न करें। सुरक्षित अपलोड सुविधा बाद में जोड़ी जाएगी।</p>
+      <button class="btn primary" type="submit">आवेदन जमा करें</button>
+      <div id="formMessage" class="message" aria-live="polite"></div>
+    </form>
+  </section>
+  <section id="track" class="section panel">
+    <span class="eyebrow blue">आवेदन ट्रैक करें</span><h2>अपने आवेदन की स्थिति देखें</h2>
+    <form id="trackForm" class="track-form"><input id="trackId" required placeholder="आवेदन नंबर लिखें"><button class="btn primary">स्थिति देखें</button></form>
+    <div id="trackResult" class="message"></div>
+  </section>
+  <section id="payment" class="section payment">
+    <div><span class="eyebrow">भुगतान</span><h2>भुगतान सुविधा</h2><p>भुगतान केवल सेवा शुल्क की पुष्टि और अधिकृत भुगतान व्यवस्था शुरू होने के बाद करें।</p></div>
+    <div class="payment-note"><strong>अभी भुगतान सुविधा तैयार की जा रही है।</strong><p>फिलहाल किसी अनजान QR या लिंक पर भुगतान न करें।</p></div>
+  </section>
+  <section id="admin" class="section panel admin">
+    <span class="eyebrow blue">केवल परीक्षण के लिए</span><h2>एडमिन पैनल (डेमो)</h2>
+    <p class="muted">यह पैनल इसी ब्राउज़र में सेव किए गए डेमो आवेदन दिखाता है। यह सुरक्षित एडमिन लॉगिन नहीं है।</p>
+    <button id="loadAdmin" class="btn dark" type="button">डेमो आवेदन देखें</button>
+    <div id="adminArea"></div>
+  </section>
+</main>
+<footer><strong>CHAND E-SEVA PORTAL</strong><p>संपर्क / WhatsApp: <a href="https://wa.me/919813216697">9813216697</a></p><small>यह एक प्रारंभिक डेमो वेबसाइट है। सरकारी विभाग की आधिकारिक वेबसाइट नहीं है।</small></footer>
+<script src="app.js"></script>
+</body>
+</html>
